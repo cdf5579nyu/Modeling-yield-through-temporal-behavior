@@ -1,4 +1,4 @@
-# Predictive Modeling of Student Non-Yield Through Temporal Behavioral Analysis, Financial-Aid Signals, and Unsupervised Anomaly Detection
+# Estimating University Enrollment Yield via Temporal Clickstream Dynamics and Behavioral Segmentation
 
 **Author:** Carlos Figueroa  
 **Course:** CISC 5800 — Machine Learning (Fall 2026)  
